@@ -1,0 +1,123 @@
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 17% 96%;
+    --foreground: 210 29% 13%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 29% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 29% 13%;
+
+    --primary: 145 63% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 211 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 14% 89%;
+    --muted-foreground: 215 14% 46%;
+
+    --accent: 210 14% 93%;
+    --accent-foreground: 210 29% 13%;
+
+    --destructive: 354 70% 54%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 36 100% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 214 20% 88%;
+    --input: 214 20% 88%;
+    --ring: 210 29% 24%;
+
+    --radius: 0.5rem;
+
+    --navbar: 210 29% 24%;
+    --navbar-foreground: 0 0% 100%;
+
+    --success-bg: 120 39% 95%;
+    --success-border: 145 63% 42%;
+    --success-text: 140 50% 20%;
+
+    --error-bg: 354 70% 96%;
+    --error-border: 354 70% 54%;
+    --error-text: 354 60% 30%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 29% 8%;
+    --foreground: 210 14% 93%;
+    --card: 210 29% 12%;
+    --card-foreground: 210 14% 93%;
+    --popover: 210 29% 12%;
+    --popover-foreground: 210 14% 93%;
+    --primary: 145 63% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 211 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 20% 18%;
+    --muted-foreground: 215 14% 60%;
+    --accent: 210 20% 18%;
+    --accent-foreground: 210 14% 93%;
+    --destructive: 354 70% 54%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 36 100% 50%;
+    --warning-foreground: 0 0% 100%;
+    --border: 210 20% 22%;
+    --input: 210 20% 22%;
+    --ring: 145 63% 42%;
+    --navbar: 210 29% 10%;
+    --navbar-foreground: 0 0% 100%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Noto Sans Devanagari', sans-serif; /* Fallback chain */
+  }
+}
+
+/* Move @font-face outside layers, fix path */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  src: url('./fonts/NotoSansDevanagari-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Improves loading */
+}
+
+@media print {
+  body {
+    font-family: 'Noto Sans Devanagari', 'NotoDevanagari', sans-serif !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  * {
+    font-family: inherit !important; /* Force on all elements */
+  }
+}
